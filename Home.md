@@ -3,8 +3,9 @@
 Ce wiki contient des résumés d’articles scientifiques , de projets d’applications mobiles et des descriptions.
 
 ## 📄 Pages disponibles
-- [Résumé de l’application mobile vka2 Klavier](Résumé-de-l’application-mobile-vka2-Klavier)
-- [Résumé d’article scientifique](Résumé-d’article-scientifique)
+
+- [Résumé de l’application mobile Klavier](Resume-Klavier)
+- [Résumé d’article scientifique](Resume-Article-Scientifique)
 
 ## 📚 À propos
 
