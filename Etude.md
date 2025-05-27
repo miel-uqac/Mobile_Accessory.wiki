@@ -247,7 +247,7 @@ Bonne correction et bonne saisie !
 
 ```
 
----Merci pour votre participation
+Merci pour votre participation
 
 
 ```
