@@ -2,7 +2,7 @@
 
 # Introduction
 
-L'application Klavier transforme un appareil Android (tablette ou téléphone) en  
+L'application Klavier transforme un appareil Android (téléphone) en  
 clavier et souris pour ordinateur, en utilisant un microcontrôleur comme pont entre  
 les deux via USB (Android ↔ microcontrôleur) et Bluetooth (microcontrôleur ↔ PC).  
 Cette étude vise à comprendre les usages, les avantages et les limites de Klavier  
@@ -18,10 +18,10 @@ l’écriture de code.
 Les participants utiliseront le matériel suivant :  
 - Un téléphone Android équipé de l’application Klavier.  
 - Un microcontrôleur Xiao nRF52840 Sense, configuré avec un script Python  
-  pour recevoir des commandes via USB (depuis la tablette) et transmettre des  
+  pour recevoir des commandes via USB (depuis le telephone) et transmettre des  
   signaux Bluetooth (vers l’ordinateur) en tant que périphérique HID  
   (clavier/souris).  
-- Un ordinateur personnel (portable ou de bureau) avec prise en charge  
+- Un ordinateur (portable ou de bureau) avec prise en charge  
   Bluetooth pour recevoir les interactions simulées.  
 - Un câble USB-C vers USB-C à angle droit (90°), permettant une connexion  
   ergonomique entre la tablette et le microcontrôleur, réduisant  
@@ -32,17 +32,17 @@ Les participants utiliseront le matériel suivant :
 # Procédure
 
 Pendant 30 minutes, les participants utiliseront Klavier comme principal  
-outil d’entrée (clavier + souris) pour réaliser des tâches de programmation (écriture  
+outil d’entrée (saisie de texte + deplacement de texte) pour réaliser des tâches de programmation (écriture  
 de code, navigation dans l’éditeur, exécution de commandes).  
 L'application sera configurée avec :  
-- Un clavier virtuel avec autocomplétions  
+- Un clavier virtuel avec autocomplétions(cllavier virtuel avec aide intelligence, entree gestuelle)  
 - La fonction souris (trackpad virtuel)  
 - Des macros prédéfinies (par exemple : "build", "run", "git commit")  
 - Le layout QWERTY ou AZERTY selon la préférence
 
 Un journal des actions sera enregistré :  
 - Touche pressée  
-- Usage des macros  
+- Usage des macros (copier-coller)
 - Mouvements de souris  
 - Sélection de texte (similaires aux raccourcis de type Ctrl+C, Ctrl+V, flèches, etc.)  
 - Temps d'utilisation
@@ -88,7 +88,7 @@ L’objectif est de :
 ✅ Observer votre capacité à **naviguer et utiliser les raccourcis** (copier, coller, couper)  
 ✅ Tester la saisie des **caractères spéciaux** (`#`, `{}`, `\\n`, etc.)  
 ✅ Vérifier la **gestion des erreurs de syntaxe** et votre aisance à les corriger  
-✅ Évaluer votre confort général avec l’application Klavier
+
 
 ---
 
