@@ -8,7 +8,7 @@ Ce wiki contient des résumés d’articles scientifiques , de projets d’appli
 - [Résumé d’article scientifique](Resume-Article-Scientifique)
 - [Matériel prêt](Materiels-Pret)
 - [Etude](Etude)
-- [Explication code circuit_python](Code circuit_Python
+- [Explication code circuit_python](Code circuit_Python)
 
 ## 📚 À propos
 
