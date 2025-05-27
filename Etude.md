@@ -253,7 +253,51 @@ Bonne correction et bonne saisie !
 
 ```
 
-Merci pour votre participation
+
+print("🧪 Bienvenue dans l'étude utilisateur de l'application Klavier\n")
+
+# Étape 1 : Saisie des informations de base
+nom = input("Quel est ton prénom ? ")
+age = input("Quel âge as-tu ? ")
+
+if int(age) < 18:
+    statut = "mineur"
+else:
+    statut = "majeur"
+
+print(f"\nBonjour {nom}, tu es {statut}.\n")
+
+# Étape 2 : Exercice de frappe (boucle)
+print("🔄 Nous allons maintenant faire un petit exercice de frappe.")
+print("Regarde bien ce qui s'affiche :")
+
+for i in range(3):
+    print(f"➡️ Itération {i+1}: Ceci est un test de frappe avec Klavier.")
+
+print("\n📝 Merci ! Passons à l'étape suivante.\n")
+
+# Étape 3 : Questions sur l’expérience
+avis_frappe = input("✏️ Comment trouves-tu la frappe sur Klavier ? ")
+avis_navigation = input("🖱️ Et la navigation (trackpad, macros) ? ")
+avis_confort = input("💡 Te sens-tu à l'aise avec l'application ? ")
+
+# Étape 4 : Création du fichier Markdown (cette partie est donnée en désordre aux participants et à réorganiser)
+# Voici la version FINALE attendue :
+with open("resume_klavier.md", "w") as f:
+    f.write("# Résumé de session Klavier\n\n")
+    f.write("**Nom** :" + nom + "\n")
+    f.write(f"**Âge** : {age} ans ({statut})\n\n")
+    f.write("- Frappe : " + avis_frappe + "\n")
+    f.write("- Navigation : " + avis_navigation + "\n")
+    f.write("- Confort : " + avis_confort + "\n")
+    f.write("\nFin de la session Klavier.\n")
+
+# Étape 5 : Fonction de salutation finale
+def dire_au_revoir(prenom):
+    print(f"Merci {prenom} d'avoir participé à ce test. Bonne journée !")
+
+dire_au_revoir(nom)
+
 
 
 ```
