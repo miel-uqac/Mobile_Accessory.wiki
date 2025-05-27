@@ -1,6 +1,5 @@
 ---
 
-````markdown
 # Introduction
 
 L'application Klavier transforme un appareil Android (tablette ou téléphone) en  
