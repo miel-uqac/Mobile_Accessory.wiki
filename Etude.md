@@ -252,8 +252,7 @@ with open("resume_klavier.md", "w") as f:
 Bonne correction et bonne saisie ! 
 
 ```
-
-
+ Voici le script complet 
 print("🧪 Bienvenue dans l'étude utilisateur de l'application Klavier\n")
 
 # Étape 1 : Saisie des informations de base
@@ -297,7 +296,5 @@ def dire_au_revoir(prenom):
     print(f"Merci {prenom} d'avoir participé à ce test. Bonne journée !")
 
 dire_au_revoir(nom)
-
-
 
 ```
