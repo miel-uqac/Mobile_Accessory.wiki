@@ -31,7 +31,7 @@ Les participants utiliseront le matériel suivant :
 
 # Procédure
 
-Pendant cinq heures, les participants utiliseront Klavier comme principal  
+Pendant 30 minutes, les participants utiliseront Klavier comme principal  
 outil d’entrée (clavier + souris) pour réaliser des tâches de programmation (écriture  
 de code, navigation dans l’éditeur, exécution de commandes).  
 L'application sera configurée avec :  
@@ -73,7 +73,7 @@ L’étude vise à :
 
 ## 📝 Description générale
 
-Bienvenue ! Ce projet final consiste à **écrire un script Python complet** en suivant un scénario précis.  
+Bienvenue ! Ce tutoriel consiste à **écrire un script Python complet** en suivant un scénario précis.  
 Vous devrez **corriger et réorganiser** une section fournie en désordre, et **ajouter deux lignes manquantes** explicitement.
 
 L’objectif est de :
@@ -243,11 +243,11 @@ with open("resume_klavier.md", "w") as f:
 
 ✅ Ce tutoriel complet dure environ **30 minutes** et est conçu pour évaluer tous les aspects essentiels de votre expérience avec l’application **Klavier**.
 
-Bonne correction et bonne saisie ! 😊🚀
+Bonne correction et bonne saisie ! 
 
 ```
 
 ---
 
-Si tu veux, je peux aussi le transformer en **fichier .md** prêt à partager (avec entêtes YAML, etc.) ! Tu me dis ? 🚀✨
+
 ```
