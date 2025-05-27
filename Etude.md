@@ -49,9 +49,15 @@ Un journal des actions sera enregistré :
 
 Un questionnaire et une entrevue semi-structurée seront administrés à la fin.
 
-Les participants (10 à 15, étudiants ou développeurs débutants) utiliseront leur propre PC,  
-mais le téléphone et le microcontrôleur seront fournis. Ils devront utiliser Klavier exclusivement  
-pendant les sessions d’étude.
+Les participants (10 étudiants ou développeurs débutants) utiliseront le **même ordinateur** fourni par l’équipe de recherche, afin de garantir des conditions de test identiques pour tous.  
+Ils n’utiliseront **pas leur propre PC**. Le téléphone Android (équipé de Klavier) et le microcontrôleur seront également fournis par l’équipe.
+
+➡️ **Procédure de rotation** :  
+- Les **5 premiers participants** commenceront en utilisant le **téléphone avec Klavier** (en mode clavier/souris) pour suivre le tutoriel, puis referont le même tutoriel directement sur l’ordinateur (sans Klavier).  
+- Les **5 autres participants** commenceront par faire le tutoriel directement sur l’ordinateur (sans Klavier), puis referont le tutoriel en utilisant le téléphone et Klavier.
+
+👉 Cette approche permettra de comparer objectivement les performances et le confort d’utilisation entre un clavier/souris physique et l’application Klavier.
+
 
 ---
 
