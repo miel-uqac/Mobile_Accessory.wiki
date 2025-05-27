@@ -8,6 +8,7 @@ Ce wiki contient des résumés d’articles scientifiques , de projets d’appli
 - [Résumé d’article scientifique](Resume-Article-Scientifique)
 - [Matériel prêt](Materiels-Pret)
 - [Etude](Etude)
+- [Explication code circuit_python](Code circuit_Python
 
 ## 📚 À propos
 
@@ -15,7 +16,7 @@ Ces pages présentent :
 - Un article scientifique sur les gestes de raccourcis pour l’édition de texte mobile.
 - Une application Android transformant une tablette ou un téléphone en clavier/souris pour PC.
 - Une liste du matériel disponible ou nécessaire pour les expérimentations ou démonstrations.
-
+- Une etude a effectuer 
 
 ## ✍️ Objectif
 Présenter et documenter des travaux liés à l’interaction homme-machine, au développement mobile et aux interfaces utilisateurs innovantes.
