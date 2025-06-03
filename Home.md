@@ -9,6 +9,7 @@ Ce wiki contient des résumés d’articles scientifiques, de projets d’applic
 - [Matériel prêt](Materiels-Pret)
 - [Etude](Etude)
 - [Script Python BLE pour Klavier](Script-Python-BLE-Klavier)
+- [Méthodes de journalisation](Méthode de journalisation)
 
 ## 📚 À propos
 
@@ -18,6 +19,7 @@ Ces pages présentent :
 - Une liste du matériel disponible ou nécessaire pour les expérimentations ou démonstrations.
 - Une étude à effectuer.
 - Un script Python utilisant BLE pour la communication entre Klavier et un PC.
+- Les différentes méthodes de journalisation
 
 ## ✍️ Objectif
 
