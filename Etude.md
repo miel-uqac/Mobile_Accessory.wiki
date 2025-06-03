@@ -38,7 +38,7 @@ L'objectif est de comparer les performances et l'expérience utilisateur entre c
 L'application sera configurée avec :  
 - Un clavier virtuel avec autocomplétions (clavier virtuel avec aide intelligente, entrée gestuelle).  
 - La fonction souris (trackpad virtuel).  
-- Des macros prédéfinies (par exemple : `build`, `run`, `git commit`).  
+- Des macros prédéfinies .  
 - Le layout QWERTY ou AZERTY selon la préférence.
 
 Un journal des actions sera enregistré :  
