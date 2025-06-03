@@ -177,7 +177,7 @@ dire_bonjour(utilisateur)
 
 🎉 Félicitations, vous avez terminé le tutoriel.
 
-🙏 **Merci beaucoup pour votre participation.**
+
 
 
 ---
@@ -185,7 +185,7 @@ dire_bonjour(utilisateur)
 **Fin du tutoriel** 🚀
 
 ```
-
+🙏 **Merci beaucoup pour votre participation.**
 ---
 
 ```
