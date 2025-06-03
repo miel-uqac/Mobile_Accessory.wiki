@@ -185,7 +185,7 @@ dire_bonjour(utilisateur)
 **Fin du tutoriel** 🚀
 
 ```
-🙏 **Merci beaucoup pour votre participation.**
----
+🙏 Merci beaucoup pour votre participation.
+
 
 ```
