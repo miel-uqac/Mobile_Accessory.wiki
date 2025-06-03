@@ -1,4 +1,4 @@
-# 🧠Bienvenue sur le Wiki
+# 🧠 Bienvenue sur le Wiki
 
 Ce wiki contient des résumés d’articles scientifiques, de projets d’applications mobiles et des descriptions.
 
@@ -9,7 +9,7 @@ Ce wiki contient des résumés d’articles scientifiques, de projets d’applic
 - [Matériel prêt](Materiels-Pret)
 - [Etude](Etude)
 - [Script Python BLE pour Klavier](Script-Python-BLE-Klavier)
-- [Méthodes de journalisation](Méthode de journalisation)
+- [Méthode de journalisation](Methode-Journalisation)
 
 ## 📚 À propos
 
@@ -19,7 +19,10 @@ Ces pages présentent :
 - Une liste du matériel disponible ou nécessaire pour les expérimentations ou démonstrations.
 - Une étude à effectuer.
 - Un script Python utilisant BLE pour la communication entre Klavier et un PC.
-- Les différentes méthodes de journalisation
+- Les différentes **méthodes de journalisation** (ordinateur et application Klavier), comprenant :
+  - la capture des frappes clavier et mouvements de souris côté ordinateur,
+  - la collecte des données de saisie sur l’application Klavier,
+  - la comparaison des deux jeux de données pour identifier les écarts ou les avantages de chaque méthode.
 
 ## ✍️ Objectif
 
