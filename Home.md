@@ -10,6 +10,7 @@ Ce wiki contient des résumés d’articles scientifiques, de projets d’applic
 - [Etude](Etude)
 - [Script Python BLE pour Klavier](Script-Python-BLE-Klavier)
 - [Méthode de journalisation](Methode-Journalisation)
+- [Tutoriel pour l'étude](Tutoriel)
 
 ## 📚 À propos
 
@@ -19,6 +20,7 @@ Ces pages présentent :
 - Une liste du matériel disponible ou nécessaire pour les expérimentations ou démonstrations.
 - Une étude à effectuer.
 - Un script Python utilisant BLE pour la communication entre Klavier et un PC.
+- Un tutoriel étape par étape pour guider les participants dans l’étude.
 - Les différentes **méthodes de journalisation** (ordinateur et application Klavier), comprenant :
   - la capture des frappes clavier et mouvements de souris côté ordinateur,
   - la collecte des données de saisie sur l’application Klavier,
