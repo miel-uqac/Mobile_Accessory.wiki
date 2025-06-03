@@ -31,6 +31,7 @@ Le système enregistrera votre vitesse de frappe et votre taux d’erreur.
 1. Ouvrez l’éditeur Python. (Elle est disponible dans la barre des tâches.)
 2. Assurez-vous que la fenêtre est bien visible.  
 3. Ne commencez rien tant que les instructions ne vous y invitent pas.
+4. Créez un **nouveau fichier Python** : cliquez sur `Fichier > Nouveau fichier`, puis enregistrez-le sous le nom `etude_ton_Nom.py`(remplace ton_Nom par ton nom exemple `etude_marc.py`).
 
 ---
 
