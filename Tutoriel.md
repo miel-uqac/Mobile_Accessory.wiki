@@ -14,11 +14,12 @@
 
 ## 🟣 Étape 0 – Test de frappe initial
 
-Veuillez cliquer sur le lien suivant :  
-➡️ [10FastFingers – Test de frappe](https://10fastfingers.com/typing-test/french)
+➡️ Un test de frappe s’affiche déjà à l’écran.
+🔹 Lisez attentivement les phrases qui s’affichent.
+Merci de saisir les phrases qui apparaissent, aussi exactement et naturellement que possible.
 
-🔹 Lisez attentivement les phrases qui s’affichent.  
-🔹 Tapez-les **exactement** telles qu’elles apparaissent, sans vous précipiter.  
+Le système enregistrera votre vitesse de frappe et votre taux d’erreur.
+Vous n’avez rien à faire d’autre. 
 
 ✅ Une fois terminé, vous pouvez fermer la page.  
 👉 Nous allons maintenant passer au tutoriel Python.
