@@ -15,7 +15,8 @@
 ## 🟣 Étape 0 – Test de frappe initial
 
 ➡️ Un test de frappe s’affiche déjà à l’écran.
-🔹 Lisez attentivement les phrases qui s’affichent.
+
+Lisez attentivement les phrases qui s’affichent.
 Merci de saisir les phrases qui apparaissent, aussi exactement et naturellement que possible.
 
 Le système enregistrera votre vitesse de frappe et votre taux d’erreur.
