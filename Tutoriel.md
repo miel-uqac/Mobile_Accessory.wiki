@@ -28,7 +28,7 @@ Le système enregistrera votre vitesse de frappe et votre taux d’erreur.
 
 ## 🟣 Étape 1 – Mise en place
 
-1. Ouvrez l’éditeur Python.  
+1. Ouvrez l’éditeur Python. (Elle est disponible dans la barre des tâches.)
 2. Assurez-vous que la fenêtre est bien visible.  
 3. Ne commencez rien tant que les instructions ne vous y invitent pas.
 
