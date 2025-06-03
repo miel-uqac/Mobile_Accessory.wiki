@@ -20,7 +20,6 @@ Lisez attentivement les phrases qui s’affichent.
 Merci de saisir les phrases qui apparaissent, aussi exactement et naturellement que possible.
 
 Le système enregistrera votre vitesse de frappe et votre taux d’erreur.
-Vous n’avez rien à faire d’autre. 
 
 ✅ Une fois terminé, vous pouvez fermer la page.  
 👉 Nous allons maintenant passer au tutoriel Python.
